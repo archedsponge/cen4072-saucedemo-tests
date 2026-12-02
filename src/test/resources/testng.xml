@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="CEN 4072 SauceDemo Functional Suite" verbose="1" parallel="none">
+  <test name="SauceDemo browser checks">
+    <classes>
+      <class name="edu.fgcu.cen4072.LoginTests"/>
+      <class name="edu.fgcu.cen4072.InventoryTests"/>
+      <class name="edu.fgcu.cen4072.ProductDetailsTests"/>
+      <class name="edu.fgcu.cen4072.CartTests"/>
+      <class name="edu.fgcu.cen4072.CheckoutInformationTests"/>
+      <class name="edu.fgcu.cen4072.CheckoutOverviewTests"/>
+      <class name="edu.fgcu.cen4072.OrderCompletionTests"/>
+      <class name="edu.fgcu.cen4072.EndToEndTests"/>
+    </classes>
+  </test>
+</suite>
